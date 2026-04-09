@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses - LearnCode Academy</title>
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+.section { padding: 80px 50px; }
+
+
+.course-card {
+    background: rgba(0,255,255,0.1);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 250px;
+}
+
+/* Course card width adjustments */
+.course-card {
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #0ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.btn:hover { background: #00baba; }
+
+/* Media Queries */
+@media (max-width: 1024px) {
+    .course-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2em; margin-bottom: 20px; }
+    .course-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Our Courses</h1>
+
+<section class="section">
+    <div class="course-card">
+        <h3>Python Programming</h3>
+        <p>Interactive Python basics to advanced.</p>
+        <button class="btn">Enroll</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Java Programming</h3>
+        <p>Master Java programming with hands-on exercises.</p>
+        <button class="btn">Enroll</button>
+    </div>
+
+    <div class="course-card">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JS, Django for full-stack.</p>
+        <button class="btn">Enroll</button>
+    </div>
+
+    
+    <br><br>
+    <button class="btn" onclick="goHome()">Back to Home</button>
+</section>
+
+<script>
+    function goHome(){
+    window.location.href = "home.html";
+}
+</script>
+
+</body>
+</html>
